@@ -1,0 +1,10 @@
+{% extends 'cook/base.html' %}
+{% block title %} Recipe Detail {% endblock %}
+{% block content %}
+  <h1>Recipe Details</h1>
+  {% for recipe in recipes %}
+    <h2>{{ recipe.name }}</h2>
+    <p>{{ recipe.description }}</p>
+    <hr>
+  {% endfor %}
+{% endblock %}
